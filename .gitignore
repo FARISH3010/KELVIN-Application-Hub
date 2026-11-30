@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+testvenv/
+.venv/
+env/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & distribution artifacts
+build/
+dist/
+*.exe
+*.dll
+_internal/
+
+# Node.js
+node_modules/
+
+# Secrets, credentials & sessions
+.env
+*.env
+credentials.json
+token.json
+client_secrets.json
+mycreds.txt
+*.session
+
+# Temporary & generated files
+temp_processing/
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
